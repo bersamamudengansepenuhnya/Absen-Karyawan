@@ -1,0 +1,7 @@
+{
+  "name": "Sistem Absensi SMK Prima Unggul",
+  "description": "Aplikasi absensi terintegrasi untuk siswa dan karyawan SMK Prima Unggul dengan manajemen role admin, guru, dan staf.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
